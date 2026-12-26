@@ -1,0 +1,20 @@
+EP NAMETAG - Fabric 26.3
+
+BAUEN (einmalig, Windows)
+1. Java 25 (JDK) installieren: https://adoptium.net  (Temurin 25, .msi;
+   beim Installieren "JAVA_HOME setzen" anschalten)
+2. Diese ZIP entpacken
+3. Doppelklick auf BAUEN.bat  (beim ersten Mal dauert es ein paar Minuten)
+4. Die Datei build\libs\epnametag-1.0.0.jar in .minecraft\mods kopieren
+5. Fabric Loader (0.20.1 oder neuer) und Fabric API fuer 26.3 muessen auch drin sein
+
+BENUTZEN
+  /nametag   oeffnet das Menue
+  Max. 3 Effekte. Farben als Hex-Code, z.B. #FF00AA (Feld leeren = Farbe weg)
+
+SEHEN ANDERE DAS?
+  Ja, wenn sie dieselbe Mod haben und "Teilen" an ist. Der Server braucht nichts.
+  Dafuer werden deine Minecraft-UUID und dein Style an den oeffentlichen
+  MQTT-Server broker.emqx.io geschickt (er sieht dabei deine IP-Adresse).
+  Es gibt keine Anmeldung: wer deine UUID kennt, koennte theoretisch einen
+  falschen Style fuer dich senden. "Teilen: Aus" schaltet alles ab.

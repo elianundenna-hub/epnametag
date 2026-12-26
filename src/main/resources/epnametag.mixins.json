@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "de.epapst.nametag.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "injectors": { "defaultRequire": 1 },
+  "client": [
+    "ChatComponentMixin",
+    "FontMixin",
+    "LivingEntityRendererMixin",
+    "PlayerMixin",
+    "PlayerTabOverlayMixin"
+  ]
+}
